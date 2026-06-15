@@ -1,22 +1,14 @@
 {
   "mappings": [
-    "/content/carvelo/language-masters/en:/",
-    "/content/carvelo/language-masters/en/:/en/",
-    "/content/carvelo/language-masters/fr/:/fr/",
-    "/content/carvelo/language-masters/fr:/fr",
-    "/content/carvelo/language-masters/es/:/es/",
-    "/content/carvelo/language-masters/es:/es",
-    "/content/carvelo/language-masters/ja/:/ja/",
-    "/content/carvelo/language-masters/ja:/ja",
-    "/content/carvelo/language-masters/de/:/de/",
-    "/content/carvelo/language-masters/de:/de",
-    "/content/carvelo/configuration:/.helix/config.json",
-    "/content/carvelo/metadata:/metadata.json",
-    "/content/carvelo/redirects:/redirects.json",
-    "/content/carvelo/placeholders:/placeholders.json"
+    "/content/antaneja/6a2fa9e97a364920b164122a/language-masters/en:/",
+    "/content/antaneja/6a2fa9e97a364920b164122a/language-masters/en/:/en/",
+    "/content/antaneja/6a2fa9e97a364920b164122a/configuration:/.helix/config.json",
+    "/content/antaneja/6a2fa9e97a364920b164122a/metadata:/metadata.json",
+    "/content/antaneja/6a2fa9e97a364920b164122a/redirects:/redirects.json",
+    "/content/antaneja/6a2fa9e97a364920b164122a/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/carvelo/",
-    "/content/dam/carvelo/"
+    "/content/antaneja/6a2fa9e97a364920b164122a/",
+    "/content/dam/antaneja/6a2fa9e97a364920b164122a/"
   ]
 }
